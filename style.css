@@ -1,0 +1,80 @@
+/* Umumiy tanlash */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+}
+
+/* Box */
+.box {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input */
+input[type="number"] {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+input[type="number"]:focus {
+  border-color: #74ebd5;
+  outline: none;
+  box-shadow: 0 0 10px rgba(116,235,213,0.5);
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #74ebd5;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #57c7b8;
+  transform: scale(1.05);
+}
+
+/* Natija */
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  transition: color 0.3s;
+}
+
+/* Ballga qarab rang */
+#result.text-A { color: #4CAF50; }      /* yashil */
+#result.text-B { color: #2196F3; }      /* ko‘k */
+#result.text-C { color: #FF9800; }      /* to‘q sariq */
+#result.text-Fail { color: #F44336; }   /* qizil */
